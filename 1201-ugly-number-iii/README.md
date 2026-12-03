@@ -1,4 +1,3 @@
-
 # 1201. Ugly Number III
 
 **Platform:** LeetCode  

@@ -20,6 +20,7 @@ If multiple indices have the same minimum average difference, return the smalles
 
 Instead of calculating the sum of both subarrays repeatedly, we use prefix sums to achieve an efficient solution.
 
+
 ### Algorithm
 
 1. Calculate the total sum of the array.

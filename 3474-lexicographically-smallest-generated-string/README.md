@@ -181,4 +181,4 @@ If this helped you:
 * ⭐ Star the repo
 * 🔥 Follow for more DSA + System Design
 
-**#CodeWithIshwar** | Ishwar Chandra Tiwari
+**#CodeWithIshwar | Ishwar Chandra Tiwari**

@@ -75,4 +75,4 @@ class Solution {
 
 **Ishwar Chandra Tiwari | CodeWithIshwar**
 
-*Consistency. Patterns. Real Engineering Thinking.*
+***Consistency. Patterns. Real Engineering Thinking.***

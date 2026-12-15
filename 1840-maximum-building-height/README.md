@@ -63,3 +63,5 @@ This problem combines:
 * Greedy constraint propagation
 * Interval optimization
 * Peak height calculation between bounded points
+
+  **CodeWithIshwar | Ishwar Chandra Tiwari**
